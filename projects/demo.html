@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>申朴信息 - 国内领先金融科技解决方案专家</title>
+    <meta name="description" content="申朴信息是国内领先的金融科技与企业数字化转型解决方案服务商，15年行业深耕经验。">
+    <meta name="keywords" content="金融科技,数字化转型,AI赋能,信息安全,信创">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', system-ui, sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #0ea5e9, #22c55e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #0ea5e9;
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .footer-gradient {
+            background: linear-gradient(135deg, #0c4a6e 0%, #075985 100%);
+        }
+        
+        .tech-circle {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .tech-circle:nth-child(2) {
+            animation-delay: 1s;
+        }
+        
+        .tech-circle:nth-child(3) {
+            animation-delay: 2s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4">
+            <nav class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-bold text-sky-800">申朴信息</span>
+                    <span class="text-xs px-2 py-1 bg-green-500 text-white rounded">870221</span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="nav-link text-gray-700 font-medium hover:text-sky-600 active">首页</a>
+                    <a href="#services" class="nav-link text-gray-700 font-medium hover:text-sky-600">核心产品</a>
+                    <a href="#products" class="nav-link text-gray-700 font-medium hover:text-sky-600">产品方案</a>
+                    <a href="#qualifications" class="nav-link text-gray-700 font-medium hover:text-sky-600">企业实力</a>
+                    <a href="#about" class="nav-link text-gray-700 font-medium hover:text-sky-600">关于我们</a>
+                    <a href="#contact" class="px-5 py-2 bg-sky-600 text-white rounded-lg font-medium hover:bg-sky-700 transition-colors">联系我们</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full text-sky-700 text-sm mb-6 shadow-md">
+                        <span>🏆</span>
+                        <span>15年行业深耕</span>
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl font-extrabold text-sky-900 leading-tight mb-6">
+                        <span class="gradient-text">融智于用</span><br>
+                        国内领先金融科技解决方案专家
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        申朴信息专注于为银行、保险、证券、互联网等行业客户提供全栈式数字化转型服务，拥有完整的AI、大数据、信创、信息安全技术体系。
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#services" class="px-8 py-3 bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 transition-all">
+                            了解核心产品
+                        </a>
+                        <a href="#contact" class="px-8 py-3 border-2 border-sky-600 text-sky-600 rounded-lg font-semibold hover:bg-sky-600 hover:text-white transition-all">
+                            联系我们
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="relative h-80 flex items-center justify-center">
+                    <div class="tech-circle absolute w-48 h-48 rounded-full bg-gradient-to-br from-sky-500 to-green-500 opacity-30" style="top: 10%; right: 10%;"></div>
+                    <div class="tech-circle absolute w-36 h-36 rounded-full bg-gradient-to-br from-green-500 to-sky-500 opacity-30" style="bottom: 10%; left: 10%;"></div>
+                    <div class="tech-circle absolute w-24 h-24 rounded-full bg-gradient-to-br from-sky-500 to-sky-700 opacity-30" style="top: 30%; left: 30%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-4xl md:text-5xl font-extrabold gradient-text mb-2">15+</div>
+                    <div class="text-gray-600">年行业经验</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-extrabold gradient-text mb-2">25+</div>
+                    <div class="text-gray-600">城市覆盖</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-extrabold gradient-text mb-2">500+</div>
+                    <div class="text-gray-600">专业团队</div>
+                </div>
+                <div>
+                    <div class="text-4xl md:text-5xl font-extrabold gradient-text mb-2">数百家</div>
+                    <div class="text-gray-600">合作客户</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-sky-900 mb-4">核心产品体系</h2>
+                <p class="text-xl text-gray-600">五大核心产品，全方位赋能企业数字化转型</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+                    <div class="text-5xl mb-4">🔄</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">数字化转型服务</h3>
+                    <p class="text-gray-600 mb-4">企业全周期数字化转型定制方案，业务场景-技术应用全链条升级服务</p>
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-700">了解更多 →</a>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+                    <div class="text-5xl mb-4">🤖</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">AI赋能服务</h3>
+                    <p class="text-gray-600 mb-4">自有核心AI技术场景化定制，企业智能体系搭建，AI驱动业务升级服务</p>
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-700">了解更多 →</a>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+                    <div class="text-5xl mb-4">🛡️</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">信息安全服务</h3>
+                    <p class="text-gray-600 mb-4">网络安全监测、数据加密、安全风险排查、企业信息资产安全保障服务</p>
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-700">了解更多 →</a>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+                    <div class="text-5xl mb-4">🖥️</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">信创适配服务</h3>
+                    <p class="text-gray-600 mb-4">数据库信创全流程服务，含规划咨询、系统选型适配、应用开发迁移</p>
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-700">了解更多 →</a>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+                    <div class="text-5xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">ITO/BPO外包服务</h3>
+                    <p class="text-gray-600 mb-4">项目外包、人力外包、业务流程外包等多元化外包服务</p>
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-700">了解更多 →</a>
+                </div>
+                
+                <div class="bg-gradient-to-br from-sky-600 to-sky-800 rounded-2xl p-8 text-white flex flex-col justify-center">
+                    <h3 class="text-xl font-bold mb-4">准备好开始您的数字化转型之旅了吗？</h3>
+                    <p class="text-sky-100 mb-6">专业团队为您提供定制化解决方案</p>
+                    <a href="#contact" class="inline-block px-6 py-3 bg-white text-sky-700 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        立即咨询
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-sky-900 mb-4">自研产品矩阵</h2>
+                <p class="text-xl text-gray-600">从平台到应用，完整的产品生态体系</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">📈</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-sky-100 text-sky-700 rounded-full text-xs font-semibold mb-4">AI赋能</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">APM可观测平台</h3>
+                    <p class="text-gray-600">全链路应用性能监控与可观测性解决方案</p>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">💻</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-sky-100 text-sky-700 rounded-full text-xs font-semibold mb-4">AI赋能</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">AI辅助编程</h3>
+                    <p class="text-gray-600">智能化代码生成与编程辅助工具</p>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">🧠</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-sky-100 text-sky-700 rounded-full text-xs font-semibold mb-4">AI赋能</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">领域模型训练</h3>
+                    <p class="text-gray-600">垂直领域大模型训练与定制服务</p>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">🏦</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-semibold mb-4">金融科技</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">SME中小微产业金融系统</h3>
+                    <p class="text-gray-600">中小微企业金融服务数字化解决方案</p>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">📊</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-semibold mb-4">金融科技</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">业财一体化BI数据平台</h3>
+                    <p class="text-gray-600">企业业务与财务数据一体化分析平台</p>
+                </div>
+                
+                <div class="card-hover bg-white rounded-2xl p-8 shadow-sm border border-gray-100 text-center">
+                    <div class="inline-block p-4 bg-gradient-to-br from-sky-100 to-green-100 rounded-xl mb-4">
+                        <span class="text-5xl">🛡️</span>
+                    </div>
+                    <span class="inline-block px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-semibold mb-4">安全信创</span>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">移动安全SaaS服务平台</h3>
+                    <p class="text-gray-600">企业移动应用全生命周期安全管理</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section -->
+    <section id="qualifications" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-sky-900 mb-4">企业实力与资质荣誉</h2>
+                <p class="text-xl text-gray-600">权威资质认证，行业荣誉认可</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">🏆</div>
+                    <h3 class="font-bold text-sky-900 mb-2">高新技术企业</h3>
+                    <p class="text-sm text-gray-600">国家科学技术部</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">💻</div>
+                    <h3 class="font-bold text-sky-900 mb-2">软件企业认定</h3>
+                    <p class="text-sm text-gray-600">软件行业协会</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">⭐</div>
+                    <h3 class="font-bold text-sky-900 mb-2">专精特新中小企业</h3>
+                    <p class="text-sm text-gray-600">国家工信部</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">✅</div>
+                    <h3 class="font-bold text-sky-900 mb-2">ISO9001认证</h3>
+                    <p class="text-sm text-gray-600">质量管理体系</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">🛡️</div>
+                    <h3 class="font-bold text-sky-900 mb-2">ISO27001认证</h3>
+                    <p class="text-sm text-gray-600">信息安全管理</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">🤝</div>
+                    <h3 class="font-bold text-sky-900 mb-2">华为生态服务商</h3>
+                    <p class="text-sm text-gray-600">华为技术有限公司</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">👥</div>
+                    <h3 class="font-bold text-sky-900 mb-2">人力资源服务许可证</h3>
+                    <p class="text-sm text-gray-600">人社部颁发</p>
+                </div>
+                
+                <div class="bg-white rounded-xl p-6 text-center border border-gray-200 card-hover">
+                    <div class="text-4xl mb-3">📋</div>
+                    <h3 class="font-bold text-sky-900 mb-2">劳务派遣经营许可证</h3>
+                    <p class="text-sm text-gray-600">正规劳务派遣资质</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-sky-900 mb-6">企业简介</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        上海申朴信息技术股份有限公司成立于2010年，是国内领先的金融科技与企业数字化转型解决方案服务商。
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        公司以「融智于用」为核心理念，围绕"数转智改"核心战略，为银行、保险、证券、互联网等行业客户提供全栈式数字化转型服务。
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="text-center p-4 bg-gray-50 rounded-xl">
+                            <div class="text-2xl mb-2">🌟</div>
+                            <h4 class="font-bold text-sky-900 text-sm mb-1">品牌理念</h4>
+                            <p class="text-xs text-gray-600">申信达成，朴心进取</p>
+                        </div>
+                        <div class="text-center p-4 bg-gray-50 rounded-xl">
+                            <div class="text-2xl mb-2">💡</div>
+                            <h4 class="font-bold text-sky-900 text-sm mb-1">核心理念</h4>
+                            <p class="text-xs text-gray-600">融智于用</p>
+                        </div>
+                        <div class="text-center p-4 bg-gray-50 rounded-xl">
+                            <div class="text-2xl mb-2">❤️</div>
+                            <h4 class="font-bold text-sky-900 text-sm mb-1">服务宗旨</h4>
+                            <p class="text-xs text-gray-600">用心创造价值</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <div class="p-12 bg-gradient-to-br from-sky-600 to-green-500 rounded-3xl text-white text-center">
+                        <div class="text-6xl font-extrabold mb-2">2010</div>
+                        <div class="text-xl">创立年份</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-white rounded-2xl shadow-lg">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">企业愿景</h3>
+                    <p class="text-gray-600">成为国内领先的数字科技服务商</p>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-2xl shadow-lg">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">企业使命</h3>
+                    <p class="text-gray-600">用技术赋能企业数字化转型</p>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-2xl shadow-lg">
+                    <div class="text-4xl mb-4">💎</div>
+                    <h3 class="text-xl font-bold text-sky-900 mb-3">核心价值观</h3>
+                    <p class="text-gray-600">诚信、创新、专业、共赢</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-sky-900 mb-4">联系我们</h2>
+                <p class="text-xl text-gray-600">全国25+城市服务网络，专业团队为您提供咨询服务</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-sky-900 mb-8">联系方式</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="text-3xl">📞</div>
+                            <div>
+                                <h4 class="font-bold text-sky-900 mb-1">咨询热线</h4>
+                                <p class="text-lg text-gray-600">(021)-6075 6566</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="text-3xl">✉️</div>
+                            <div>
+                                <h4 class="font-bold text-sky-900 mb-1">电子邮箱</h4>
+                                <p class="text-lg text-gray-600">hr@cisetech.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="text-3xl">📍</div>
+                            <div>
+                                <h4 class="font-bold text-sky-900 mb-1">总部地址</h4>
+                                <p class="text-lg text-gray-600">上海市浦东新区国展路1529号906-908室</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-12">
+                        <h4 class="font-bold text-sky-900 mb-4">服务网络</h4>
+                        <div class="grid grid-cols-4 gap-3">
+                            <div class="p-4 bg-white rounded-lg text-center border-2 border-sky-500 bg-sky-50">
+                                <span class="text-2xl">🏙️</span>
+                                <p class="font-semibold text-sky-900 mt-1">上海</p>
+                                <p class="text-xs text-sky-600">总部</p>
+                            </div>
+                            <div class="p-4 bg-white rounded-lg text-center border border-gray-200">
+                                <span class="text-2xl">🏛️</span>
+                                <p class="font-semibold text-sky-900 mt-1">北京</p>
+                            </div>
+                            <div class="p-4 bg-white rounded-lg text-center border border-gray-200">
+                                <span class="text-2xl">🌆</span>
+                                <p class="font-semibold text-sky-900 mt-1">深圳</p>
+                            </div>
+                            <div class="p-4 bg-white rounded-lg text-center border border-gray-200">
+                                <span class="text-2xl">🏞️</span>
+                                <p class="font-semibold text-sky-900 mt-1">杭州</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-sky-900 mb-6">在线咨询</h3>
+                    
+                    <form class="space-y-5">
+                        <div>
+                            <label class="block font-semibold text-gray-700 mb-2">姓名 *</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-sky-500" placeholder="请输入您的姓名">
+                        </div>
+                        
+                        <div>
+                            <label class="block font-semibold text-gray-700 mb-2">联系电话 *</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-sky-500" placeholder="请输入您的联系电话">
+                        </div>
+                        
+                        <div>
+                            <label class="block font-semibold text-gray-700 mb-2">电子邮箱</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-sky-500" placeholder="请输入您的电子邮箱">
+                        </div>
+                        
+                        <div>
+                            <label class="block font-semibold text-gray-700 mb-2">咨询业务</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-sky-500">
+                                <option>请选择咨询业务</option>
+                                <option>数字化转型服务</option>
+                                <option>AI赋能服务</option>
+                                <option>信息安全服务</option>
+                                <option>信创适配服务</option>
+                                <option>ITO/BPO外包服务</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block font-semibold text-gray-700 mb-2">留言内容 *</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-sky-500" placeholder="请详细描述您的需求..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full py-4 bg-sky-600 text-white rounded-lg font-semibold hover:bg-sky-700 transition-colors">
+                            提交咨询
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-gradient text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="text-2xl font-bold">申朴信息</span>
+                        <span class="text-xs px-2 py-1 bg-green-500 text-white rounded">870221</span>
+                    </div>
+                    <p class="text-sky-200 leading-relaxed">
+                        国内领先的金融科技与企业数字化转型解决方案服务商，15年行业深耕经验。
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">核心产品</h4>
+                    <ul class="space-y-2 text-sky-200">
+                        <li><a href="#" class="hover:text-white transition-colors">数字化转型</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">AI赋能服务</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">信息安全</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">信创适配</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">产品方案</h4>
+                    <ul class="space-y-2 text-sky-200">
+                        <li><a href="#" class="hover:text-white transition-colors">APM可观测平台</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">AI辅助编程</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">金融科技解决方案</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">安全与信创产品</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">联系我们</h4>
+                    <ul class="space-y-3 text-sky-200">
+                        <li class="flex items-start gap-2">
+                            <span>📞</span>
+                            <span>(021)-6075 6566</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span>✉️</span>
+                            <span>hr@cisetech.com</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span>📍</span>
+                            <span>上海市浦东新区</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-sky-700 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sky-300 text-sm">© 2024 上海申朴信息技术股份有限公司 版权所有</p>
+                <p class="text-sky-300 text-sm">沪ICP备XXXXXXXX号</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // 导航激活状态
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
